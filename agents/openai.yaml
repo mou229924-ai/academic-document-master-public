@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Document Master"
+  short_description: "Word、PDF 与 Typst 一体化学术文档排版、跨格式转换、五层质检与自动修复系统"
+  default_prompt: "请使用 $academic-document-master 分析并处理我的学术文档，按规范完成排版或格式转换，并在交付前执行五层质量检查。"
